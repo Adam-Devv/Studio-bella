@@ -19,7 +19,7 @@
                         <li><a href="${basePath}specials.html">Specials & Offers</a></li>
                         <li><a href="${basePath}blog.html">Blog</a></li>
                         <li><a href="${basePath}faq.html">FAQ</a></li>
-                        <li><a href="https://maps.app.goo.gl/CFUm4szhaurXJqWY9" target="_blank">Get Directions</a></li>
+                        <li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Studio%20Bella%20Permanent%20Makeup%2C%206611%20River%20Place%20Blvd%20Suite%20101%2C%20Austin%2C%20TX%2078730&amp;destination_place_id=ChIJjX2-Qrg0W4YRmtMn0KZmkoE" target="_blank" rel="noopener">Get Directions</a></li>
                          <li><a href="${basePath}privacy-policy.html">Privacy Policy</a></li> <!-- Assuming you might create this -->
                          <li><a href="${basePath}terms-of-service.html">Terms of Service</a></li> <!-- Assuming you might create this -->
                     </ul>
@@ -32,7 +32,7 @@
                 <div class="6u$ 12u$(xsmall)">
                     <h4>Contact</h4>
                     <ul style="color:white; list-style: none; padding-left: 0;">
-                        <li><i class="fa fa-map-marker" aria-hidden="true" style="margin-right: 8px;"></i> <a href="https://maps.app.goo.gl/CFUm4szhaurXJqWY9" target="_blank">6611 Riverplace Boulevard<br><span style="padding-left: 20px;">Suite 101, Austin, TX 78730</span><br><span style="padding-left: 20px;">Medical Towers at Riverplace</span></a></li>
+                        <li><i class="fa fa-map-marker" aria-hidden="true" style="margin-right: 8px;"></i> <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Studio%20Bella%20Permanent%20Makeup%2C%206611%20River%20Place%20Blvd%20Suite%20101%2C%20Austin%2C%20TX%2078730&amp;destination_place_id=ChIJjX2-Qrg0W4YRmtMn0KZmkoE" target="_blank" rel="noopener">6611 River Place Blvd, Suite 101<br><span style="padding-left: 20px;">Austin, TX 78730</span><br><span style="padding-left: 20px;">Riverplace Medical Towers</span></a><br><span style="padding-left: 20px; font-size: 0.85em; opacity: 0.8;">We moved from Jester Blvd in 2024</span></li>
                         <li style="margin-top: 1em;"><i class="fa fa-phone" aria-hidden="true" style="margin-right: 8px;"></i> <a href="tel://15129668542">512 966 8542</a></li>
                         <li style="margin-top: 1em;"><i class="fa fa-envelope" aria-hidden="true" style="margin-right: 8px;"></i> <a href="mailto:studiobellaspaaustin@gmail.com">StudioBellaSpaAustin@gmail.com</a></li>
                     </ul>
